@@ -7,7 +7,7 @@ import java.time.temporal.*;
 import java.util.*;
 import java.util.List;
 
-public class SimuladorPoissonJava extends JFrame {
+public class v2SimuladorPoissonJava extends JFrame {
     private static final String ARCHIVO_CSV = "superstore_inventario_limpio.csv";
     private static final int N = 1000; // semanas a simular
 
@@ -28,7 +28,7 @@ public class SimuladorPoissonJava extends JFrame {
     private JLabel lblResultados;
     private PanelGrafico panelGrafico;
 
-    public SimuladorPoissonJava() {
+    public v2SimuladorPoissonJava() {
         super("Simulador de Stock Semanal con Poisson");
         cargarDatosCSV();
         setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -304,6 +304,6 @@ public class SimuladorPoissonJava extends JFrame {
         try {
             UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
         } catch (Exception ignored) {}
-        SwingUtilities.invokeLater(() -> new SimuladorPoissonJava().setVisible(true));
+        SwingUtilities.invokeLater(() -> new v2SimuladorPoissonJava().setVisible(true));
     }
 }
